@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peter Adams-Portfolio</title>
+     <link rel="icon" href="static/images/adams.jpg" type="image/jpg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="static/css/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css">
+</head>
+<body>
+      <!--Header-->
+  <header class="fixed-top bg-primary shadow-sm">
+    <nav class="navbar navbar-expand-lg navbar-light container">
+      <a class="navbar-brand" href="#">Peter Adams</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link active" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link active" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link active" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+   <!--Hero Section-->
+  <section id="home" class="d-flex align-items-center" style="min-height:100vh; background: url('static/images/adams.jpg.jpg') center/cover no-repeat;">
+    <div class="container text-center text-light">
+      <h1 class="display-4 fw-bold">Peter Adams Sikali</h1>
+    <p class="lead fw-bold" style="color: #00ffff;">
+      I'm a professional Web Developer skilled in HTML, CSS and Bootstrap
+    </p>
+    </div>
+  </section>
+
+  <!--About Section-->
+  <section id="about" class="py-5 bg-light">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-4">
+          <img src="static/images/adams.jpg.jpg" alt="Your Photo" class="img-fluid rounded">
+        </div>
+        <div class="col-md-8">
+          <h2>About Me</h2>
+          <p>Hello, I am Peter Adams, a passionate web developer with experience in creating responsive and modern websites. I love turning ideas into functional and beautiful digital experiences.</p>
+          <ul>
+            <li><strong>Email:</strong>adamssikali01@gmail.com</li>
+            <li><strong>Phone:</strong>+254703449132</li>
+            <li><strong>Location:</strong>Nairobi, Kenya</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <!--Services Section-->
+  <section id="services" class="py-5">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2>Services</h2>
+        <p>Here is what I can do for you</p>
+      </div>
+      <div class="row">
+        <div class="col-md-4 mb-4">
+          <div class="card h-100 text-center">
+            <img src="static/images/web development.jpg" class="card-img-top" alt="Web Development">
+            <div class="card-body">
+              <h5 class="card-title">Web Development</h5>
+              <p class="card-text">Building responsive and fast websites using modern technologies like HTML, CSS, JS, and Bootstrap.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="card h-100 text-center">
+            <img src="static/images/web deployment.jpg" class="card-img-top" alt="UI/UX Design">
+            <div class="card-body">
+              <h5 class="card-title">Web deployment</h5>
+              <p class="card-text">I offer deployment of websites.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-4">
+          <div class="card h-100 text-center">
+            <img src="static/images/web hosting.jpg" class="card-img-top" alt="Consulting">
+            <div class="card-body">
+              <h5 class="card-title">Web hosting</h5>
+              <p class="card-text">I provide hosting solutions for websites with fast and secure servers.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!--Contact Section-->
+  <section id="contact" class="py-5 bg-light">
+    <div class="container">
+      <div class="text-center mb-5">
+        <h2 style="color: #3066c5;">Contact Me</h2>
+        <p>Get in touch for projects or collaboration</p>
+      </div>
+      <div class="row justify-content-center">
+        <div class="col-md-8">
+          <form action="#" method="POST">
+            <div class="mb-3">
+              <input type="text" class="form-control" name="name" placeholder="Your Name" required>
+            </div>
+            <div class="mb-3">
+              <input type="email" class="form-control" name="email" placeholder="Your Email" required>
+            </div>
+            <div class="mb-3">
+              <textarea class="form-control" name="message" rows="5" placeholder="Your Message" required></textarea>
+            </div>
+            <div class="text-center">
+              <button type="submit" class="btn btn-primary">Send Message</button>
+              <h2>Embed Google Map</h2>
+              <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1021129.3284035656!2d36.18791378390413!3d-1.3031226538317533!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x182f1172d84d49a7%3A0xf7cf0254b297924c!2sNairobi%2C%20Kenya!5e0!3m2!1sen!2snl!4v1762590146453!5m2!1sen!2snl" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+   <!--Footer-->
+ <footer class="text-center py-4 bg-dark text-light">
+  <p class="mb-3">&copy; 2025 Peter Adams Sikali. All Rights Reserved.</p>
+  <div>
+    <a href="https://www.linkedin.com/in/peteradamssikali" target="_blank" class="mx-2">
+      <i class="fa-brands fa-linkedin" style="color: #3066c5;"></i>
+    </a>
+    <a href="https://www.facebook.com/vencill.adams.7" target="_blank" class="mx-2">
+      <i class="fa-brands fa-facebook" style="color: #112240;"></i>
+    </a>
+    <a href="https://www.instagram.com/adams_.s?igsh=MTI3amE0ZmtlOXIq&utm_source=ig_contact_invite" target="_blank" class="mx-2">
+      <i class="fa-brands fa-instagram" style="color: #0a1529;"></i>
+    </a>
+  </div>
+</footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="static/js/js/bootstrap.min.js"></script>
+</body>
+</html>
